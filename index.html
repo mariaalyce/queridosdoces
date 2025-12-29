@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Queridos Doces</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- PERFIL -->
+    <div class="profile">
+     <img src="queridos-doces.jpg" alt="Queridos Doces" width="150">
+      <p>@QueridosDoces</p>
+    </div>
+
+    <!-- LINKS -->
+    <div class="links">
+      <a href="#">Conheça nosso cardápio</a>
+
+      <a href="https://wa.me/5581986646251" target="_blank">
+        Acesse nosso WhatsApp
+      </a>
+
+      <button onclick="toggleSobre()">Sobre nós</button>
+
+      <a href="https://www.instagram.com/maarialyce/" target="_blank">
+        Instagram
+      </a>
+    </div>
+
+    <!-- SOBRE NÓS -->
+    <div id="sobre">
+      <h3>Sobre nós</h3>
+      <p>
+        A Queridos Doces nasceu de um carinho especial.
+        Cada doce é preparado com amor, cuidado e sabor caseiro.
+        Nosso objetivo é adoçar momentos e criar memórias deliciosas. 🍰💖
+      </p>
+    </div>
+
+    <!-- RODAPÉ -->
+    <footer>
+      Feito com ♥ por Queridos Doces
+    </footer>
+
+  </div>
+
+  <script>
+    function toggleSobre() {
+      const sobre = document.getElementById("sobre");
+      sobre.classList.toggle("mostrar");
+    }
+  </script>
+
+
+
+</body>
+</html>
